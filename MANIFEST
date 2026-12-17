@@ -4,6 +4,8 @@ Makefile.PL
 MANIFEST
 META.yml			Module meta-data (added by MakeMaker)
 README
+t/comment-indentation.po
+t/comment-indentation.t
 t/fuzzy.pot
 t/fuzzy.t
 t/plurals.pot

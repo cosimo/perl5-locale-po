@@ -444,7 +444,7 @@ sub _load_file {
                 %buffer = ();
             }
         }
-        elsif (/^#\s+(.*)/ or /^#()$/) {
+        elsif (/^#\s(.*)/ or /^#()$/) {
 
             # Translator comments
             $po = $class->new(-loaded_line_number => $line_number) unless defined($po);

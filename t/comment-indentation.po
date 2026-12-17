@@ -1,0 +1,10 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+# A translator comment whose second line is indented,
+#   because it continues the first one.
+#
+#     An indented paragraph after an empty comment line.
+msgid "Hello"
+msgstr "Hallo"
+
