@@ -16,6 +16,10 @@ t/RT87374.po
 t/RT87374.t
 t/RT94231.po
 t/RT94231.t
+t/RT107039.po
+t/RT107039.t
+t/RT119945.po
+t/RT119945.t
 t/singular.t
 t/subclass.t
 t/test.pot
